@@ -159,6 +159,7 @@ class ShortageHandler:
                         ),
                         "reliability": self._get_supplier_reliability(sid),
                         "can_fulfil": response["can_fulfil"],
+                        "unit": response["unit"],
                     }
                 )
 
@@ -209,6 +210,7 @@ class ShortageHandler:
                         "unit_price": alt["unit_price"],
                         "line_cost": round(take * alt["unit_price"], 2),
                         "delivery_days": alt["delivery_days"],
+                        "unit": alt["unit"],
                     }
                 )
                 total_cost += take * alt["unit_price"]

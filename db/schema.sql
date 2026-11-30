@@ -78,7 +78,10 @@ CREATE TABLE IF NOT EXISTS rfq (
     grade          TEXT,
     deadline       TEXT,                  -- required delivery date
     location       TEXT,
-    status         TEXT NOT NULL DEFAULT 'open'  -- open, quoted, approved, rejected
+    status         TEXT NOT NULL DEFAULT 'open',  -- open, quoted, approved, rejected
+    total_cost     REAL DEFAULT 0,
+    recommended_supplier_id TEXT,
+    reason         TEXT
 );
 
 -- --------------------------------------------------------

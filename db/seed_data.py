@@ -264,6 +264,18 @@ def init_database():
     # Apply schema
     schema_sql = SCHEMA_PATH.read_text(encoding="utf-8")
     conn.executescript(schema_sql)
+
+    # Add new columns to existing databases (ALTER TABLE is idempotent-ish via try/except)
+    for alter_sql in [
+        "ALTER TABLE rfq ADD COLUMN total_cost REAL DEFAULT 0",
+        "ALTER TABLE rfq ADD COLUMN recommended_supplier_id TEXT",
+        "ALTER TABLE rfq ADD COLUMN reason TEXT",
+    ]:
+        try:
+            conn.execute(alter_sql)
+        except sqlite3.OperationalError:
+            # Column already exists, skip
+            pass
     conn.commit()
 
     # Insert suppliers
