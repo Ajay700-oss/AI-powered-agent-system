@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1827.3640000000003 1130.45" width="1827.3640000000003" height="1130.45" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
+  </marker>
+  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
+    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
+  </marker>
+</defs>
+<line class="lifeline" data-actor="Manager" x1="106.90100000000024" y1="92.45" x2="106.90100000000024" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="MainAgent" x1="538.0570000000001" y1="70" x2="538.0570000000001" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="DB" x1="915.7530000000002" y1="70" x2="915.7530000000002" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="S1" x1="1092.7020000000002" y1="70" x2="1092.7020000000002" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="S3" x1="1320.4160000000002" y1="70" x2="1320.4160000000002" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<line class="lifeline" data-actor="S5" x1="1595.6500000000003" y1="70" x2="1595.6500000000003" y2="1100.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+<g class="block" data-type="par" data-label="Send RFQ to S1">
+  <rect x="438.83450000000016" y="182.45" width="1358.5295" height="518" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="438.83450000000016" y="182.45" width="141" height="20" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="446.83450000000016" y="192.45" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">par [Send RFQ to S1]</text>
+  <line x1="438.83450000000016" y1="368.45" x2="1797.3640000000003" y2="368.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+  <rect x="443.83450000000016" y="374.3" width="95" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="446.83450000000016" y="382.45" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">[Send RFQ to S3]</text>
+  <line x1="438.83450000000016" y1="542.45" x2="1797.3640000000003" y2="542.45" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
+  <rect x="443.83450000000016" y="548.3000000000001" width="95" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="446.83450000000016" y="556.45" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">[Send RFQ to S5]</text>
+</g>
+<g class="block" data-type="rect" data-label="rgb(240, 248, 255)">
+  <rect x="438.83450000000016" y="182.45" width="1358.5295" height="518" rx="0" ry="0" fill="rgb(240, 248, 255)" stroke="none" stroke-width="1" opacity="0.3" />
+</g>
+<g class="message" data-from="Manager" data-to="MainAgent" data-label="I need 50 sheets of 18mm Teak Plywood by Friday" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="1">
+  <line x1="106.90100000000024" y1="112.45" x2="538.0570000000001" y2="112.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="193.97900000000016" y="94.3" width="257" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="322.47900000000016" y="102.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">I need 50 sheets of 18mm Teak Plywood by Friday</text>
+  <circle class="sequence-number" cx="106.90100000000024" cy="112.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="106.90100000000024" y="112.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">1</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="S1" data-label="RFQ: 50 sheets" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="2">
+  <line x1="538.0570000000001" y1="222.45" x2="1092.7020000000002" y2="222.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="771.8795000000002" y="204.29999999999998" width="87" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="815.3795000000002" y="212.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">RFQ: 50 sheets</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="222.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="222.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">2</text>
+</g>
+<g class="message" data-from="S1" data-to="S1" data-label="Check internal catalogue &amp; stock" data-line-style="solid" data-arrow-head="filled" data-self="true" data-step="3">
+  <polyline points="1092.7020000000002,262.45 1122.7020000000002,262.45 1122.7020000000002,282.45 1092.7020000000002,282.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="1127.7020000000002" y="264.3" width="176" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="1130.7020000000002" y="272.45" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Check internal catalogue &amp; stock</text>
+  <circle class="sequence-number" cx="1092.7020000000002" cy="262.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1092.7020000000002" y="262.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">3</text>
+</g>
+<g class="message" data-from="S1" data-to="MainAgent" data-label="Quote: Full 50 sheets @ $30/sheet" data-line-style="dashed" data-arrow-head="filled" data-self="false" data-step="4">
+  <line x1="1092.7020000000002" y1="332.45" x2="538.0570000000001" y2="332.45" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <rect x="726.3795000000002" y="314.3" width="178" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="815.3795000000002" y="322.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Quote: Full 50 sheets @ $30/sheet</text>
+  <circle class="sequence-number" cx="1092.7020000000002" cy="332.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1092.7020000000002" y="332.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">4</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="S3" data-label="RFQ: 50 sheets" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="5">
+  <line x1="538.0570000000001" y1="396.45" x2="1320.4160000000002" y2="396.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="885.7365000000002" y="378.3" width="87" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="929.2365000000002" y="386.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">RFQ: 50 sheets</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="396.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="396.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">5</text>
+</g>
+<g class="message" data-from="S3" data-to="S3" data-label="Check internal catalogue (Only 30 in stock!)" data-line-style="solid" data-arrow-head="filled" data-self="true" data-step="6">
+  <polyline points="1320.4160000000002,436.45 1350.4160000000002,436.45 1350.4160000000002,456.45 1320.4160000000002,456.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="1355.4160000000002" y="438.3" width="228" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="1358.4160000000002" y="446.45" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Check internal catalogue (Only 30 in stock!)</text>
+  <circle class="sequence-number" cx="1320.4160000000002" cy="436.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1320.4160000000002" y="436.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">6</text>
+</g>
+<g class="message" data-from="S3" data-to="MainAgent" data-label="Partial Quote: 30 sheets @ $28/sheet" data-line-style="dashed" data-arrow-head="filled" data-self="false" data-step="7">
+  <line x1="1320.4160000000002" y1="506.45" x2="538.0570000000001" y2="506.45" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <rect x="832.7365000000002" y="488.3" width="193" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="929.2365000000002" y="496.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Partial Quote: 30 sheets @ $28/sheet</text>
+  <circle class="sequence-number" cx="1320.4160000000002" cy="506.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1320.4160000000002" y="506.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">7</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="S5" data-label="RFQ: 50 sheets" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="8">
+  <line x1="538.0570000000001" y1="570.45" x2="1595.6500000000003" y2="570.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="1023.3535000000002" y="552.3000000000001" width="87" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="1066.8535000000002" y="560.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">RFQ: 50 sheets</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="570.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="570.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">8</text>
+</g>
+<g class="message" data-from="S5" data-to="S5" data-label="Check internal catalogue &amp; stock" data-line-style="solid" data-arrow-head="filled" data-self="true" data-step="9">
+  <polyline points="1595.6500000000003,610.45 1625.6500000000003,610.45 1625.6500000000003,630.45 1595.6500000000003,630.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="1630.6500000000003" y="612.3000000000001" width="176" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="1633.6500000000003" y="620.45" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Check internal catalogue &amp; stock</text>
+  <circle class="sequence-number" cx="1595.6500000000003" cy="610.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1595.6500000000003" y="610.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">9</text>
+</g>
+<g class="message" data-from="S5" data-to="MainAgent" data-label="Quote: Full 50 sheets @ $33/sheet" data-line-style="dashed" data-arrow-head="filled" data-self="false" data-step="10">
+  <line x1="1595.6500000000003" y1="680.45" x2="538.0570000000001" y2="680.45" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <rect x="977.8535000000002" y="662.3000000000001" width="178" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="1066.8535000000002" y="670.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Quote: Full 50 sheets @ $33/sheet</text>
+  <circle class="sequence-number" cx="1595.6500000000003" cy="680.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="1595.6500000000003" y="680.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">10</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="DB" data-label="Save received quotes into quotation_history" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="11">
+  <line x1="538.0570000000001" y1="735.45" x2="915.7530000000002" y2="735.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="609.9050000000002" y="717.3000000000001" width="234" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="726.9050000000002" y="725.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Save received quotes into quotation_history</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="735.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="735.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">11</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="DB" data-label="Query price_history for last confirmed purchase" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="12">
+  <line x1="538.0570000000001" y1="775.45" x2="915.7530000000002" y2="775.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="598.9050000000002" y="757.3000000000001" width="256" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="726.9050000000002" y="765.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Query price_history for last confirmed purchase</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="775.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="775.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">12</text>
+</g>
+<g class="message" data-from="DB" data-to="MainAgent" data-label="Last purchase was $29/sheet (from S1)" data-line-style="dashed" data-arrow-head="filled" data-self="false" data-step="13">
+  <line x1="915.7530000000002" y1="815.45" x2="538.0570000000001" y2="815.45" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <rect x="624.9050000000002" y="797.3000000000001" width="204" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="726.9050000000002" y="805.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Last purchase was $29/sheet (from S1)</text>
+  <circle class="sequence-number" cx="915.7530000000002" cy="815.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="915.7530000000002" y="815.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">13</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="Manager" data-label="Present Options &amp; LLM Recommendation:
+&quot;Recommend Split Purchase (S3 + S1) to save $60, or single PO from S1 for simplicity.&quot;" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="14">
+  <line x1="538.0570000000001" y1="870.45" x2="106.90100000000024" y2="870.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="106.47900000000016" y="845.1500000000001" width="432" height="30.6" rx="2" ry="2" fill="var(--bg)" />
+  <text x="322.47900000000016" y="860.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)"><tspan x="322.47900000000016" dy="-3.3000000000000007">Present Options &amp; LLM Recommendation:</tspan><tspan x="322.47900000000016" dy="14.3">&quot;Recommend Split Purchase (S3 + S1) to save $60, or single PO from S1 for simplicity.&quot;</tspan></text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="870.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="870.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">14</text>
+</g>
+<g class="message" data-from="Manager" data-to="MainAgent" data-label="Clicks &quot;Approve Split Order&quot;" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="15">
+  <line x1="106.90100000000024" y1="925.45" x2="538.0570000000001" y2="925.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="245.97900000000016" y="907.3000000000001" width="153" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="322.47900000000016" y="915.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Clicks &quot;Approve Split Order&quot;</text>
+  <circle class="sequence-number" cx="106.90100000000024" cy="925.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="106.90100000000024" y="925.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">15</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="DB" data-label="Create PO #1 (S3: 30 sheets) &amp; PO #2 (S1: 20 sheets) [Status: APPROVED]" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="16">
+  <line x1="538.0570000000001" y1="980.45" x2="915.7530000000002" y2="980.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="539.9050000000002" y="962.3000000000001" width="374" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="726.9050000000002" y="970.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Create PO #1 (S3: 30 sheets) &amp; PO #2 (S1: 20 sheets) [Status: APPROVED]</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="980.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="980.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">16</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="DB" data-label="Insert confirmed rates into price_history ($28 &amp; $30)" data-line-style="solid" data-arrow-head="filled" data-self="false" data-step="17">
+  <line x1="538.0570000000001" y1="1020.45" x2="915.7530000000002" y2="1020.45" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
+  <rect x="590.9050000000002" y="1002.3000000000001" width="272" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="726.9050000000002" y="1010.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Insert confirmed rates into price_history ($28 &amp; $30)</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="1020.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="1020.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">17</text>
+</g>
+<g class="message" data-from="MainAgent" data-to="Manager" data-label="Confirmed! PO #1 and PO #2 generated. Price history updated." data-line-style="dashed" data-arrow-head="filled" data-self="false" data-step="18">
+  <line x1="538.0570000000001" y1="1060.45" x2="106.90100000000024" y2="1060.45" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
+  <rect x="162.47900000000016" y="1042.3" width="320" height="16.3" rx="2" ry="2" fill="var(--bg)" />
+  <text x="322.47900000000016" y="1050.45" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Confirmed! PO #1 and PO #2 generated. Price history updated.</text>
+  <circle class="sequence-number" cx="538.0570000000001" cy="1060.45" r="9" fill="var(--_arrow)" stroke="var(--bg)" stroke-width="1" />
+  <text x="538.0570000000001" y="1060.45" class="sequence-number-label" font-size="10" text-anchor="middle" font-weight="600" fill="var(--bg)" dy="3.5">18</text>
+</g>
+<g class="note" data-position="over" data-actors="MainAgent">
+  <polygon points="242.78500000000003,120.45 827.3290000000002,120.45 833.3290000000002,126.45 833.3290000000002,143.45 242.78500000000003,143.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="827.3290000000002,120.45 833.3290000000002,126.45 827.3290000000002,126.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="538.0570000000001" y="131.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)"><tspan x="538.0570000000001" dy="-3.3000000000000007">1. LLM extracts: Qty=50, SKU=&quot;PLY-18-TK&quot;, Category=&quot;Wood and timber&quot;</tspan><tspan x="538.0570000000001" dy="14.3">2. Deterministic Code maps category to: S1, S3, S5</tspan></text>
+</g>
+<g class="note" data-position="over" data-actors="MainAgent,S5">
+  <polygon points="950.0785000000002,147.45 1177.6285000000003,147.45 1183.6285000000003,153.45 1183.6285000000003,170.45 950.0785000000002,170.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="1177.6285000000003,147.45 1183.6285000000003,153.45 1177.6285000000003,153.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="1066.8535000000002" y="158.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Step 3: Broadcast Structured RFQ in Parallel</text>
+</g>
+<g class="note" data-position="over" data-actors="MainAgent,DB">
+  <polygon points="616.0700000000002,688.45 831.7400000000002,688.45 837.7400000000002,694.45 837.7400000000002,711.45 616.0700000000002,711.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="831.7400000000002,688.45 837.7400000000002,694.45 831.7400000000002,694.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="726.9050000000002" y="699.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Step 4: Database Logging &amp; History Check</text>
+</g>
+<g class="note" data-position="over" data-actors="MainAgent">
+  <polygon points="201.20500000000015,823.45 868.9090000000001,823.45 874.9090000000001,829.45 874.9090000000001,846.45 201.20500000000015,846.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="868.9090000000001,823.45 874.9090000000001,829.45 868.9090000000001,829.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="538.0570000000001" y="834.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)"><tspan x="538.0570000000001" dy="-10.450000000000001">Step 5: Deterministic Python Calculations</tspan><tspan x="538.0570000000001" dy="14.3">• Single option: S1 (50 x $30 = $1,500)</tspan><tspan x="538.0570000000001" dy="14.3">• Split option: S3 (30 x $28) + S1 (20 x $30) = $1,440 (Save $60!)</tspan></text>
+</g>
+<g class="note" data-position="over" data-actors="Manager,MainAgent">
+  <polygon points="242.53200000000015,878.45 396.42600000000016,878.45 402.42600000000016,884.45 402.42600000000016,901.45 242.53200000000015,901.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="396.42600000000016,878.45 402.42600000000016,884.45 396.42600000000016,884.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="322.47900000000016" y="889.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Step 6: Human Approval Step</text>
+</g>
+<g class="note" data-position="over" data-actors="MainAgent,DB">
+  <polygon points="592.3100000000002,933.45 855.5000000000002,933.45 861.5000000000002,939.45 861.5000000000002,956.45 592.3100000000002,956.45" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <polygon points="855.5000000000002,933.45 861.5000000000002,939.45 855.5000000000002,939.45" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="726.9050000000002" y="944.95" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Step 7: PO Creation &amp; Immediate Price History Update</text>
+</g>
+<g class="actor" data-id="Manager" data-label="Manager" data-type="actor">
+  <g transform="translate(88.90100000000024,32) scale(1.5)">
+    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+    <path d="M15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7C13.6569 7 15 8.34315 15 10Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+    <path d="M5.62842 18.3563C7.08963 17.0398 9.39997 16 12 16C14.6 16 16.9104 17.0398 18.3716 18.3563" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+  </g>
+  <text x="106.90100000000024" y="84" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Manager</text>
+</g>
+<g class="actor" data-id="MainAgent" data-label="Main Procurement Agent" data-type="participant">
+  <rect x="448.83450000000016" y="30" width="178.44499999999996" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="538.0570000000001" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Main Procurement Agent</text>
+</g>
+<g class="actor" data-id="DB" data-label="SQLite Database" data-type="participant">
+  <rect x="849.5015000000002" y="30" width="132.503" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="915.7530000000002" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">SQLite Database</text>
+</g>
+<g class="actor" data-id="S1" data-label="Supplier S1 (Wood)" data-type="participant">
+  <rect x="1022.0045000000002" y="30" width="141.395" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1092.7020000000002" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Supplier S1 (Wood)</text>
+</g>
+<g class="actor" data-id="S3" data-label="Supplier S3 (Wood)" data-type="participant">
+  <rect x="1247.4955000000002" y="30" width="145.841" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1320.4160000000002" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Supplier S3 (Wood)</text>
+</g>
+<g class="actor" data-id="S5" data-label="Supplier S5 (Wood)" data-type="participant">
+  <rect x="1522.7295000000004" y="30" width="145.841" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="1595.6500000000003" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">Supplier S5 (Wood)</text>
+</g>
+</svg>

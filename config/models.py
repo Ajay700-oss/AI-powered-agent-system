@@ -5,7 +5,7 @@ Environment variables (load from .env):
 - GEMINI_API_KEY   : API key for the Main Procurement Agent (Gemini)
 - GEMINI_MODEL     : Gemini model name (default: gemini-2.5-flash)
 - QWEN_BASE_URL    : Ollama base URL for Supplier Agents (default: http://localhost:11434)
-- QWEN_MODEL_NAME  : Qwen model name for Supplier Agents (default: qwen3-4b)
+- QWEN_MODEL_NAME  : Qwen model name for Supplier Agents (default: qwen2.5:3b-instruct)
 
 All purchasing decisions must be based on validated application data.
 Never hardcode API keys.
@@ -72,7 +72,7 @@ def load_model_config() -> ModelConfig:
     )
     qwen = QwenConfig(
         base_url=os.getenv("QWEN_BASE_URL", "http://localhost:11434"),
-        model_name=os.getenv("QWEN_MODEL_NAME", "qwen3-4b"),
+        model_name=os.getenv("QWEN_MODEL_NAME", "qwen2.5:3b-instruct"),
     )
     config = ModelConfig(gemini=gemini, qwen=qwen)
     config.validate()

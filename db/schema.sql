@@ -78,8 +78,7 @@ CREATE TABLE IF NOT EXISTS rfq (
     grade          TEXT,
     deadline       TEXT,                  -- required delivery date
     location       TEXT,
-    status         TEXT NOT NULL DEFAULT 'open',  -- open, quoted, approved, rejected
-    FOREIGN KEY (rfq_id) REFERENCES rfq(rfq_id)
+    status         TEXT NOT NULL DEFAULT 'open'  -- open, quoted, approved, rejected
 );
 
 -- --------------------------------------------------------
